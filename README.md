@@ -1,4 +1,4 @@
-# 🚪 Automatic Door Agent
+# 🚪 Automatic Door Opener Agent
 
 A **simple reflex agent** written in Python that controls an automatic door. The agent decides what to do using only its **current percept** and a set of **condition-action rules**. It keeps no memory of past percepts and no model of the world.
 
